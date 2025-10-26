@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-danger">
+   
+  
+    <div class="container py-5">
+    
+    <form id="websiteForm" class="card p-4 shadow-sm mb-4" onsubmit="addWebsite(event)">
+      <div class="mb-3">
+        <label for="siteName" class="form-label fw-bold">Website Name</label>
+        <input
+          type="text"
+          id="siteName"
+          class="form-control"
+          placeholder="Enter website name"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="siteURL" class="form-label fw-bold">Website URL</label>
+        <input
+          type="url"
+          id="siteURL"
+          class="form-control"
+          placeholder="https://example.com"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Add Website</button>
+    </form>
+
+    
+    <div class="card p-3 shadow-sm">
+      <table class="table table-bordered table-success text-center align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>#</th>
+            <th>Website Name</th>
+            <th>Visit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+    
+    
+    
+
+
+    <script src="main.js"></script>
+</body>
+</html>
